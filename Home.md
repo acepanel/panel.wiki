@@ -1,1 +1,1 @@
-文档已搬迁至 Moe Tom：[https://tom.moe/docs](https://tom.moe/docs)
+文档已搬迁至官网：[https://ratpanel.github.io/](https://ratpanel.github.io/)
